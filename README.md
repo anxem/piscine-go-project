@@ -182,8 +182,4 @@ As I continue improving my Go skills, I plan to build:
 
 # Author
 
-**Ayodeji Olanrewaju**
-
-Backend developer focused on building practical tools and improving problem-solving skills with Go.
-
-GitHub Portfolio in progress.
+**Chibuzor Anselm Obilor**
